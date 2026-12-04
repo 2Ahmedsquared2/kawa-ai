@@ -1,1 +1,16 @@
 **/.env
+
+# Secrets hygiene
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+*credentials*.json
+.aws/credentials
+
+# Committed virtualenvs (still tracked; removal is a follow-up)
+kawaai-backend/kawaai-backend-env/
+kawa-ai-venv/
+**/kawa-ai-venv/
